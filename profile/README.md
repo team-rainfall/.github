@@ -12,5 +12,5 @@ Team Rainfall is a group made up of hobbyists and is currently dedicated to code
 
 ## Contacts  
 Email: crystall1ne@outlook.com   
-afdian: [team-rainfall](https://ifdian.net/a/team-rainfall)
+afdian: [team-rainfall](https://ifdian.net/a/team-rainfall)  
 Discord: [Team Rainfall](https://discord.gg/jUAxQ8bj)
